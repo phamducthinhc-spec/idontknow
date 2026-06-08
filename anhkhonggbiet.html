@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Em còn yêu anh không?</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto:wght@300&display=swap');
+        
+        body {
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            background: linear-gradient(135deg, #ff9a9e 0%, #fad0c4 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            font-family: 'Roboto', sans-serif;
+            overflow: hidden;
+            position: relative;
+        }
+
+        body::before {
+            content: '❤️';
+            position: absolute;
+            top: 10%;
+            left: 10%;
+            font-size: 60px;
+            opacity: 0.1;
+            animation: float 8s infinite ease-in-out;
+        }
+
+        body::after {
+            content: '❤️';
+            position: absolute;
+            bottom: 15%;
+            right: 12%;
+            font-size: 80px;
+            opacity: 0.1;
+            animation: float 10s infinite ease-in-out reverse;
+        }
+
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.2rem;
+            color: #d63031;
+            text-align: center;
+            margin-bottom: 60px;
+            text-shadow: 0 4px 10px rgba(214, 48, 49, 0.3);
+        }
+
+        .buttons {
+            display: flex;
+            gap: 40px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        button {
+            padding: 25px 50px;
+            font-size: 1.8rem;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.4s;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .yes-btn {
+            background: #ff4757;
+            color: white;
+        }
+
+        .no-btn {
+            background: #2f3542;
+            color: white;
+        }
+
+        button:hover {
+            transform: scale(1.1) translateY(-5px);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+        }
+
+        .yes-btn:hover {
+            background: #ff3742;
+        }
+
+        footer {
+            position: absolute;
+            bottom: 30px;
+            font-size: 1rem;
+            color: #d63031;
+            opacity: 0.8;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-30px); }
+        }
+    </style>
+</head>
+<body>
+    <h1>Em muốn ở bên anh không?</h1>
+    
+    <div class="buttons">
+        <a href="https://phamducthinhc-spec.github.io/formybabe/letter_azura.html">
+            <button class="yes-btn">Có </button>
+        </a>
+        
+        <a href="https://phamducthinhc-spec.github.io/mylastletter/mylastletter2.html">
+            <button class="no-btn">Không </button>
+        </a>
+    </div>
+
+    <footer>
+        Maybe this is the last website i make for you....
+    </footer>
+
+    <script>
+        // Bạn có thể thêm hiệu ứng nếu muốn
+        console.log("%cEm còn yêu anh không? 💕", "color: #d63031; font-size: 16px; font-family: 'Playfair Display';");
+    </script>
+</body>
+</html>
